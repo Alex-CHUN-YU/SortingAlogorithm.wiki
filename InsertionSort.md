@@ -10,13 +10,13 @@
 
 ![](https://i.stack.imgur.com/CK6vC.jpg)
 
-時間複雜度(Time complexity)
+時間複雜度(Time Complexity)
 
-Best case：O(n)
+Best Case：O(n)
 
-Worst case：O(n^2)
+Worst Case：O(n^2)
 
-Average case：O(n^2)
+Average Case：O(n^2)
 
 space：O(1)
 
