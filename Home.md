@@ -1,1 +1,1 @@
-Welcome to the SortingAlogorithm wiki!
+# Welcome to the SortingAlogorithm wiki!
