@@ -8,12 +8,11 @@
 
 ![](https://i.stack.imgur.com/1SKb2.jpg)
 
-最佳時間複雜度：O(n^2)
+Best Case：O(n^2)
 
-平均時間複雜度：O(n^2)
+Worst Case：O(n^2)
 
-最差時間複雜度：O(n^2)
+Average Case：O(n^2)
 
-空間複雜度：O(1)
-
+space：O(1)
 
