@@ -10,11 +10,13 @@
 
 ![](https://i.stack.imgur.com/CK6vC.jpg)
 
-最佳時間複雜度：O(n)
+時間複雜度(Time complexity)
 
-平均時間複雜度：O(n^2)
+Best case：O(n)
 
-最差時間複雜度：O(n^2)
+Worst case：O(n^2)
 
-空間複雜度：O(1)
+Average case：O(n^2)
+
+space：O(1)
 
